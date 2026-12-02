@@ -1,4 +1,4 @@
-# My Journey — Yaşar Bilgi
+# CV SAYFAM— Yaşar Bilgi
 
 > Every journey begins with a single step.
 
